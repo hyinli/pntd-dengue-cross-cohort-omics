@@ -1,5 +1,4 @@
 data/
 *.gz
-*.pdf
 __pycache__/
 *.pyc
