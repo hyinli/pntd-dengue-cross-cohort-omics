@@ -1,0 +1,722 @@
+layer	cohort	accession	sample_id	title	group	severity_class	phase	day	patient_id	tissue	platform	pooled	included_primary	inclusion_note	source_file
+RNA	GSE43777_GPL570	GSE43777	GSM1071039	VFP-0003_G2_DF [HG-U133Plus2]	DF	Mild	Acute	2	3	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071040	VFP-0003_G3_DF [HG-U133Plus2]	DF	Mild	Acute	df0	3	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071041	VFP-0003_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	3	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071042	VFP-0011_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	4	11	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071043	VFP-0011_G6_DHF [HG-U133Plus2]	DHF	Severe	Acute	df1	11	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071044	VFP-0011_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	11	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071045	VFP-0039_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	39	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071046	VFP-0040_G4_DF [HG-U133Plus2]	DF	Mild	Acute	df0	40	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071047	VFP-0041_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df0	41	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071048	VFP-0045_G5_DF [HG-U133Plus2]	DF	Mild	Acute	df0	45	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071049	VFP-0047_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	4	47	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071050	VFP-0047_G5_DHF [HG-U133Plus2]	DHF	Severe	Acute	df0	47	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071051	VFP-0047_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	47	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071052	VFP-0053_G4_DF [HG-U133Plus2]	DF	Mild	Acute	df0	53	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071053	VFP-0056_G4_DF [HG-U133Plus2]	DF	Mild	Acute	df0	56	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071054	VFP-0056_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df4	56	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071055	VFP-0057_G3_DF [HG-U133Plus2]	DF	Mild	Acute	3	57	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071056	VFP-0057_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df3	57	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071057	VFP-0057_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	57	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071058	VFP-0060_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	4	60	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071059	VFP-0063_G3_DF [HG-U133Plus2]	DF	Mild	Acute	3	63	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071060	VFP-0064_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df2	64	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071061	VFP-0070_G4_DF [HG-U133Plus2]	DF	Mild	Acute	df1	70	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071062	VFP-0075_G5_DF [HG-U133Plus2]	DF	Mild	Acute	df2	75	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071063	VFP-0075_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	75	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071064	VFP-0081_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df1	81	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071065	VFP-0082_G4_DF [HG-U133Plus2]	DF	Mild	Acute	4	82	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071066	VFP-0082_G5_DF [HG-U133Plus2]	DF	Mild	Acute	df0	82	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071067	VFP-0082_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	82	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071068	VFP-0083_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	83	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071069	VFP-0087_G3_DF [HG-U133Plus2]	DF	Mild	Acute	3	87	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071070	VFP-0101_G3_DF [HG-U133Plus2]	DF	Mild	Acute	3	101	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071071	VFP-0101_G4_DF [HG-U133Plus2]	DF	Mild	Acute	df0	101	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071072	VFP-0104_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df2	104	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071073	VFP-0104_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	104	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071074	VFP-0105_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df3	105	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071075	VFP-0111_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df1	111	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071076	VFP-0113_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df1	113	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071077	VFP-0117_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df1	117	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071078	VFP-0127_G5_DHF [HG-U133Plus2]	DHF	Severe	Acute	5	127	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071079	VFP-0127_G6(1)_DHF [HG-U133Plus2]	DHF	Severe	Acute	6	127	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071080	VFP-0127_G6(2)_DHF [HG-U133Plus2]	DHF	Severe	Acute	df0	127	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071081	VFP-0127_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	127	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071082	VFP-0129_G4_DF [HG-U133Plus2]	DF	Mild	Acute	df2	129	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071083	VFP-0129_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	129	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071084	VFP-0131_G3_DHF [HG-U133Plus2]	DHF	Severe	Acute	3	131	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071085	VFP-0131_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	4	131	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071086	VFP-0131_G6(1)_DHF [HG-U133Plus2]	DHF	Severe	Acute	df0	131	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071087	VFP-0131_G6(2)_DHF [HG-U133Plus2]	DHF	Severe	Acute	df2	131	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071088	VFP-0131_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	131	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071089	VFP-0161_G3_DHF [HG-U133Plus2]	DHF	Severe	Acute	3	161	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071090	VFP-0161_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	4	161	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071091	VFP-0161_G6_DHF [HG-U133Plus2]	DHF	Severe	Acute	df1	161	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071092	VFP-0161_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	161	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071093	VFP-0178_G2_DHF [HG-U133Plus2]	DHF	Severe	Acute	2	178	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071094	VFP-0178_G3_DHF [HG-U133Plus2]	DHF	Severe	Acute	3	178	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071095	VFP-0178_G5_DHF [HG-U133Plus2]	DHF	Severe	Acute	df1	178	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071096	VFP-0178_G6_DHF [HG-U133Plus2]	DHF	Severe	Acute	df3	178	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071097	VFP-0178_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	178	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071098	VFP-0186_G2_DF [HG-U133Plus2]	DF	Mild	Acute	2	186	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071099	VFP-0186_G3_DF [HG-U133Plus2]	DF	Mild	Acute	3	186	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071100	VFP_0186_G4_DF [HG-U133Plus2]	DF	Mild	Acute	df0	186	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071101	VFP-0186_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	186	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071102	VFP-0213_G1_DF [HG-U133Plus2]	DF	Mild	Acute	1	213	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071103	VFP-0213_G2_DF [HG-U133Plus2]	DF	Mild	Acute	2	213	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071104	VFP-0213_G3_DF [HG-U133Plus2]	DF	Mild	Acute	3	213	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071105	VFP_0213_G5_DF [HG-U133Plus2]	DF	Mild	Acute	df1	213	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071106	VFP-0213_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	213	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071107	VFP-0220_G2_DHF [HG-U133Plus2]	DHF	Severe	Acute	2	220	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071108	VFP_0220_G3_DHF [HG-U133Plus2]	DHF	Severe	Acute	3	220	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071109	VFP-0220_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	4	220	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071110	VFP-0220_G6_DHF [HG-U133Plus2]	DHF	Severe	Acute	df1	220	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071111	VFP-0220_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	220	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071112	VFP-0224_G1_DF [HG-U133Plus2]	DF	Mild	Acute	1	224	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071113	VFP-0224_G2_DF [HG-U133Plus2]	DF	Mild	Acute	2	224	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071114	VFP-0224_G4_DF [HG-U133Plus2]	DF	Mild	Acute	df0	224	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071115	VFP-0224_G6_DF [HG-U133Plus2]	DF	Mild	Acute	df3	224	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071116	VFP-0224_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	224	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071117	VFP-0234_G2_DHF [HG-U133Plus2]	DHF	Severe	Acute	2	234	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071118	VFP-0234_G3_DHF [HG-U133Plus2]	DHF	Severe	Acute	3	234	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071119	VFP-0234_G5_DHF [HG-U133Plus2]	DHF	Severe	Acute	df0	234	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071120	VFP-0234_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	234	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071121	VFP-0240_G3_DHF [HG-U133Plus2]	DHF	Severe	Acute	3	240	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071122	VFP-0240_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	4	240	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071123	VFP-0240_G6_DHF [HG-U133Plus2]	DHF	Severe	Acute	df1	240	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071124	VFP-0240_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	249	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071125	VFP-0243_G3_DHF [HG-U133Plus2]	DHF	Severe	Acute	3	243	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071126	VFP-0243_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	4	243	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071127	VFP-0243_G5_DHF [HG-U133Plus2]	DHF	Severe	Acute	5	243	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071128	VFP-0243_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	243	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071129	VFP-0249_G3_DHF [HG-U133Plus2]	DHF	Severe	Acute	3	249	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071130	VFP-0249_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	df0	249	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071131	VFP-0249_G6_DHF [HG-U133Plus2]	DHF	Severe	Acute	df2	249	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071132	VFP-0249_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	249	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071133	VFP-0250_G4_DHF [HG-U133Plus2]	DHF	Severe	Acute	4	250	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071134	VFP-0250_G6_DHF [HG-U133Plus2]	DHF	Severe	Acute	df1	250	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071135	VFP-0250_G7_DHF [HG-U133Plus2]	DHF	Severe	Convalescent	c	250	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071136	VFP-0255_G2_DF [HG-U133Plus2]	DF	Mild	Acute	2	255	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071137	VFP-0255_G3_DF [HG-U133Plus2]	DF	Mild	Acute	3	255	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071138	VFP-0255_G5_DF [HG-U133Plus2]	DF	Mild	Acute	df0	255	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL570	GSE43777	GSM1071139	VFP-0255_G7_DF [HG-U133Plus2]	DF	Mild	Convalescent	c	255	whole blood	GPL570	no	yes	primary meta cohort	GSE43777_GPL570_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070871	VFP-0003_G2_DF [HG-Focus]	DF	Mild	Acute	2	3	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070872	VFP-0003_G3_DF [HG-Focus]	DF	Mild	Acute	df0	3	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070873	VFP-0008_G5_DF [HG-Focus]	DF	Mild	Acute	5	8	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070874	VFP-0008_G6_DF [HG-Focus]	DF	Mild	Acute	df0	8	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070875	VFP-0008_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	8	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070876	VFP-0011_G4_DHF [HG-Focus]	DHF	Severe	Acute	4	11	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070877	VFP-0011_G6_DHF [HG-Focus]	DHF	Severe	Acute	df1	11	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070878	VFP-0011_G7_DHF [HG-Focus]	DHF	Severe	Convalescent	c	11	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070879	VFP-0012_G0_DF [HG-Focus]	DF	Mild	Acute	0	12	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070880	VFP-0012_G1_DF [HG-Focus]	DF	Mild	Acute	1	12	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070881	VFP-0012_G2_DF [HG-Focus]	DF	Mild	Acute	df0	12	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070882	VFP-0012_G3_DF [HG-Focus]	DF	Mild	Acute	df2	12	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070883	VFP-0012_G5_DF [HG-Focus]	DF	Mild	Acute	df3	12	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070884	VFP-0012_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	12	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070885	VFP-0013_G2_DF [HG-Focus]	DF	Mild	Acute	2	13	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070886	VFP-0013_G3_DF [HG-Focus]	DF	Mild	Acute	3	13	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070887	VFP-0013_G4_DF [HG-Focus]	DF	Mild	Acute	4	13	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070888	VFP-0013_G5_DF [HG-Focus]	DF	Mild	Acute	5	13	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070889	VFP-0013_G6_DF [HG-Focus]	DF	Mild	Acute	df0	13	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070890	VFP-0013_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	13	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070891	VFP-0014_G4_DF [HG-Focus]	DF	Mild	Acute	4	14	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070892	VFP-0014_G5_DF [HG-Focus]	DF	Mild	Acute	df0	14	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070893	VFP-0014_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	14	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070894	VFP-0015_G4_DF [HG-Focus]	DF	Mild	Acute	4	15	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070895	VFP-0015_G6_DF [HG-Focus]	DF	Mild	Acute	df0	15	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070896	VFP-0015_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	15	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070897	VFP-0017_G1_DF [HG-Focus]	DF	Mild	Acute	1	17	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070898	VFP-0017_G3_DF [HG-Focus]	DF	Mild	Acute	df1	17	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070899	VFP-0017_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	17	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070900	VFP-0020_G4_DF [HG-Focus]	DF	Mild	Acute	4	20	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070901	VFP-0020_G5_DF [HG-Focus]	DF	Mild	Acute	df0	20	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070902	VFP-0020_G6_DF [HG-Focus]	DF	Mild	Acute	df1	20	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070903	VFP-0021_G2_DF [HG-Focus]	DF	Mild	Acute	2	21	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070904	VFP-0021_G6_DF [HG-Focus]	DF	Mild	Acute	df1	21	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070905	VFP-0021_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	21	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070906	VFP-0022_G4_DF [HG-Focus]	DF	Mild	Acute	4	22	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070907	VFP-0022_G6_DF [HG-Focus]	DF	Mild	Acute	df1	22	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070908	VFP-0022_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	22	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070909	VFP-0023_G3_DF [HG-Focus]	DF	Mild	Acute	3	23	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070910	VFP-0023_G6_DF [HG-Focus]	DF	Mild	Acute	df1	23	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070911	VFP-0023_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	23	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070912	VFP-0025_G4_DF [HG-Focus]	DF	Mild	Acute	4	25	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070913	VFP-0025_G6_DF [HG-Focus]	DF	Mild	Acute	df0	25	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070914	VFP-0025_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	25	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070915	VFP-0026_G2_DF [HG-Focus]	DF	Mild	Acute	2	26	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070916	VFP-0026_G6_DF [HG-Focus]	DF	Mild	Acute	df1	26	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070917	VFP-0026_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	26	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070918	VFP-0027_G2_DF [HG-Focus]	DF	Mild	Acute	2	27	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070919	VFP-0027_G6_DF [HG-Focus]	DF	Mild	Acute	df1	27	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070920	VFP-0027_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	27	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070921	VFP-0029_G6_DF [HG-Focus]	DF	Mild	Acute	df2	29	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070922	VFP-0029_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	29	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070923	VFP-0030_G2_DF [HG-Focus]	DF	Mild	Acute	2	30	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070924	VFP-0030_G5_DF [HG-Focus]	DF	Mild	Acute	df1	30	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070925	VFP-0030_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	30	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070926	VFP-0031_G4_DF [HG-Focus]	DF	Mild	Acute	df0	31	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070927	VFP-0031_G5_DF [HG-Focus]	DF	Mild	Acute	df1	31	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070928	VFP-0031_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	31	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070929	VFP-0033_G2_DF [HG-Focus]	DF	Mild	Acute	2	33	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070930	VFP-0033_G5_DF [HG-Focus]	DF	Mild	Acute	df1	33	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070931	VFP-0033_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	33	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070932	VFP-0034_G3_DF [HG-Focus]	DF	Mild	Acute	2	34	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070933	VFP-0034_G6_DF [HG-Focus]	DF	Mild	Acute	df1	34	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070934	VFP-0034_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	34	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070935	VFP-0037_G4_DF [HG-Focus]	DF	Mild	Acute	4	37	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070936	VFP-0037_G6_DF [HG-Focus]	DF	Mild	Acute	df1	37	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070937	VFP-0037_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	37	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070938	VFP-0039_G2_DF [HG-Focus]	DF	Mild	Acute	2	39	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070939	VFP-0039_G5_DF [HG-Focus]	DF	Mild	Acute	df1	39	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070940	VFP-0039_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	39	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070941	VFP-0040_G2_DF [HG-Focus]	DF	Mild	Acute	2	40	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070942	VFP-0040_G4_DF [HG-Focus]	DF	Mild	Acute	df0	40	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070943	VFP-0040_G6_DF [HG-Focus]	DF	Mild	Acute	df2	40	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070944	VFP-0041_G3_DF [HG-Focus]	DF	Mild	Acute	3	41	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070945	VFP-0041_G4_DF [HG-Focus]	DF	Mild	Acute	4	41	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070946	VFP-0041_G5_DF [HG-Focus]	DF	Mild	Acute	5	41	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070947	VFP-0041_G6(1)_DF [HG-Focus]	DF	Mild	Acute	df0	41	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070948	VFP-0041_G6(2)_DF [HG-Focus]	DF	Mild	Acute	6	41	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070949	VFP-0041_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	41	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070950	VFP-0045_G4_DF [HG-Focus]	DF	Mild	Acute	4	45	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070951	VFP-0045_G5_DF [HG-Focus]	DF	Mild	Acute	df0	45	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070952	VFP-0045_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	45	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070953	VFP-0047_G4_DHF [HG-Focus]	DHF	Severe	Acute	4	47	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070954	VFP-0047_G5_DHF [HG-Focus]	DHF	Severe	Acute	df0	47	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070955	VFP-0047_G7_DHF [HG-Focus]	DHF	Severe	Convalescent	c	47	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070956	VFP-0053_G3_DF [HG-Focus]	DF	Mild	Acute	3	53	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070957	VFP-0053_G4_DF [HG-Focus]	DF	Mild	Acute	df0	53	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070958	VFP-0053_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	53	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070959	VFP-0056_G2_DF [HG-Focus]	DF	Mild	Acute	2	56	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070960	VFP-0056_G3_DF [HG-Focus]	DF	Mild	Acute	3	56	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070961	VFP-0056_G4_DF [HG-Focus]	DF	Mild	Acute	df0	56	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070962	VFP-0056_G5_DF [HG-Focus]	DF	Mild	Acute	df1	56	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070963	VFP-0056_G6_DF [HG-Focus]	DF	Mild	Acute	df4	56	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070964	VFP-0056_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	56	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070965	VFP-0057_G1_DF [HG-Focus]	DF	Mild	Acute	1	57	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070966	VFP-0057_G2_DF [HG-Focus]	DF	Mild	Acute	2	57	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070967	VFP-0057_G3_DF [HG-Focus]	DF	Mild	Acute	3	57	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070968	VFP-0057_G4_DF [HG-Focus]	DF	Mild	Acute	df0	57	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070969	VFP-0057_G6_DF [HG-Focus]	DF	Mild	Acute	df3	57	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070970	VFP-0057_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	57	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070971	VFP-0060_G3_DHF [HG-Focus]	DHF	Severe	Acute	3	60	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070972	VFP-0060_G4_DHF [HG-Focus]	DHF	Severe	Acute	4	60	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070973	VFP-0060_G7_DHF [HG-Focus]	DHF	Severe	Convalescent	c	60	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070974	VFP-0063_G3_DF [HG-Focus]	DF	Mild	Acute	3	63	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070975	VFP-0063_G5_DF [HG-Focus]	DF	Mild	Acute	df1	63	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070976	VFP-0063_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	63	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070977	VFP-0064_G2_DF [HG-Focus]	DF	Mild	Acute	2	64	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070978	VFP-0064_G3_DF [HG-Focus]	DF	Mild	Acute	3	64	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070979	VFP-0064_G4_DF [HG-Focus]	DF	Mild	Acute	4	64	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070980	VFP-0064_G5_DF [HG-Focus]	DF	Mild	Acute	5	64	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070981	VFP-0064_G6_DF [HG-Focus]	DF	Mild	Acute	df0	64	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070982	VFP-0064_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	64	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070983	VFP-0070_G2_DF [HG-Focus]	DF	Mild	Acute	2	70	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070984	VFP-0070_G4_DF [HG-Focus]	DF	Mild	Acute	df1	70	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070985	VFP-0070_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	70	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070986	VFP-0075_G2_DF [HG-Focus]	DF	Mild	Acute	2	75	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070987	VFP-0075_G5_DF [HG-Focus]	DF	Mild	Acute	df2	75	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070988	VFP-0075_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	75	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070989	VFP-0081_G2_DF [HG-Focus]	DF	Mild	Acute	2	81	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070990	VFP-0081_G6_DF [HG-Focus]	DF	Mild	Acute	df1	81	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070991	VFP-0081_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	81	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070992	VFP-0082_G4_DF [HG-Focus]	DF	Mild	Acute	4	82	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070993	VFP-0082_G5_DF [HG-Focus]	DF	Mild	Acute	df0	82	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070994	VFP-0082_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	82	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070995	VFP-0083_G2_DF [HG-Focus]	DF	Mild	Acute	2	83	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070996	VFP-0083_G5_DF [HG-Focus]	DF	Mild	Acute	df2	83	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070997	VFP-0083_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	83	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070998	VFP-0085_G3_DF [HG-Focus]	DF	Mild	Acute	3	85	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1070999	VFP-0085_G5_DF [HG-Focus]	DF	Mild	Acute	df1	85	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071000	VFP-0085_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	85	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071001	VFP-0087_G3_DF [HG-Focus]	DF	Mild	Acute	3	87	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071002	VFP-0087_G5_DF [HG-Focus]	DF	Mild	Acute	df1	87	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071003	VFP-0087_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	87	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071004	VFP-0090_G2_DF [HG-Focus]	DF	Mild	Acute	2	90	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071005	VFP-0090_G5_DF [HG-Focus]	DF	Mild	Acute	df1	90	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071006	VFP-0090_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	90	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071007	VFP-0101_G3_DF [HG-Focus]	DF	Mild	Acute	3	101	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071008	VFP-0101_G4_DF [HG-Focus]	DF	Mild	Acute	df1	101	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071009	VFP-0101_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	101	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071010	VFP-0104_G3_DF [HG-Focus]	DF	Mild	Acute	3	104	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071011	VFP-0104_G6_DF [HG-Focus]	DF	Mild	Acute	df2	104	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071012	VFP-0104_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	104	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071013	VFP-0105_G3_DF [HG-Focus]	DF	Mild	Acute	3	105	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071014	VFP-0105_G4_DF [HG-Focus]	DF	Mild	Acute	df3	105	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071015	VFP-0105_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	105	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071016	VFP-0111_G4_DF [HG-Focus]	DF	Mild	Acute	4	111	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071017	VFP-0111_G6_DF [HG-Focus]	DF	Mild	Acute	df1	111	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071018	VFP-0111_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	111	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071019	VFP-0113_G2_DF [HG-Focus]	DF	Mild	Acute	2	113	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071020	VFP-0113_G6_DF [HG-Focus]	DF	Mild	Acute	df1	113	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071021	VFP-0113_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	113	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071022	VFP-0117_G4_DF [HG-Focus]	DF	Mild	Acute	4	117	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071023	VFP-0117_G6_DF [HG-Focus]	DF	Mild	Acute	df1	117	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071024	VFP-0117_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	117	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071025	VFP-0129_G1_DF [HG-Focus]	DF	Mild	Acute	1	129	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071026	VFP-0129_G4_DF [HG-Focus]	DF	Mild	Acute	df2	129	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071027	VFP-0129_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	129	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071028	VFP-0142_G0_DF [HG-Focus]	DF	Mild	Acute	0	142	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071029	VFP-0142_G3_DF [HG-Focus]	DF	Mild	Acute	df0	142	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071030	VFP-0142_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	142	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071031	VFP-0144_G2_DF [HG-Focus]	DF	Mild	Acute	2	144	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071032	VFP-0144_G5_DF [HG-Focus]	DF	Mild	Acute	df1	144	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071033	VFP-0144_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	144	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071034	VFP-0145_G2_DF [HG-Focus]	DF	Mild	Acute	2	145	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071035	VFP-0145_G5_DF [HG-Focus]	DF	Mild	Acute	df2	145	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071036	VFP-0145_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	145	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071037	VFP-0003_G7_DF [HG-Focus]	DF	Mild	Convalescent	c	3	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE43777_GPL201	GSE43777	GSM1071038	VFP-0029_G1_DF [HG-Focus]	DF	Mild	Acute	1	29	whole blood	GPL201	no	no	platform sensitivity (same patients as GPL570)	GSE43777_GPL201_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614020	UC dengue_followup_FG47	DF	Mild	Convalescent	follow up	FG47	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614021	UC dengue_Acute_FG96	DF	Mild	Acute	2	FG96	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614022	UC dengue_Dis_FG96	DF	Mild		7	FG96	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614023	DSS_followup_FG103	DSS	Severe	Convalescent	follow up	FG103	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614024	UC dengue_Dis_FG105	DF	Mild		9	FG105	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614025	DSS_[0-1]_FG109	DSS	Severe		10	FG109	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614026	DSS_followup_FG109	DSS	Severe	Convalescent	follow up	FG109	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614027	UC dengue_Acute_FG110	DF	Mild	Acute	3	FG110	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614028	UC dengue_Dis_FG111	DF	Mild		8	FG111	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614029	DSS_acute_FG112	DSS	Severe	Acute	3	FG112	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614030	DSS_[0-1]_FG112	DSS	Severe		6	FG112	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614031	DSS_dis_FG112	DSS	Severe		9	FG112	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614032	DSS_followup_FG112	DSS	Severe	Convalescent	follow up	FG112	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614033	UC dengue_followup_FG113	DF	Mild	Convalescent	follow up	FG113	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614034	DSS_followup_FG114	DSS	Severe	Convalescent	follow up	FG114	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614035	DSS_dis_FG115	DSS	Severe		7	FG115	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614036	DSS_[0-1]_FG115	DSS	Severe		4	FG115	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614037	DSS_acute_FG117	DSS	Severe	Acute	2	FG117	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614038	DSS_[0-1]_FG117	DSS	Severe		4	FG117	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614039	DSS_dis_FG117	DSS	Severe		8	FG117	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614040	DSS_acute_FG114	DSS	Severe	Acute	3	FG114	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614041	DSS_acute_FG22	DSS	Severe	Acute	3	FG22	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614042	UC dengue_followup_FG36	DF	Mild	Convalescent	follow up	FG36	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614043	UC dengue_followup_FG37	DF	Mild	Convalescent	follow up	FG37	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614044	UC dengue_followup_FG45	DF	Mild	Convalescent	follow up	FG45	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614045	UC dengue_followup_FG51	DF	Mild	Convalescent	follow up	FG51	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614046	UC dengue_followup_FG52	DF	Mild	Convalescent	follow up	FG52	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614047	UC dengue_followup_FG54	DF	Mild	Convalescent	follow up	FG54	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614048	DSS_followup_FG366	DSS	Severe	Convalescent	follow up	FG366	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614049	UC dengue_Acute_FG368	DF	Mild	Acute	3	FG368	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614050	UC dengue_[0-1]_FG368	DF	Mild		6	FG368	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614051	DSS_acute_FG375	DSS	Severe	Acute	4	FG375	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614052	DSS_dis_FG375	DSS	Severe		11	FG375	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614053	UC dengue_Acute_FG379	DF	Mild	Acute	3	FG379	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614054	UC dengue_[0-1]_FG379	DF	Mild		7	FG379	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614055	UC dengue_[0-1]_FG221	DF	Mild		8	FG221	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614056	DSS_dis_FG167	DSS	Severe		7	FG167	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614057	UC dengue_Acute_FG170	DF	Mild	Acute	3	FG170	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614058	UC dengue_[0-1]_FG170	DF	Mild		6	FG170	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614059	DSS_[0-1]_FG173	DSS	Severe		6	FG173	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614060	DSS_dis_FG173	DSS	Severe		8	FG173	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614061	UC dengue_Acute_FG203	DF	Mild	Acute	3	FG203	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614062	UC dengue_[0-1]_FG203	DF	Mild		6	FG203	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614063	UC dengue_Dis_FG205	DF	Mild		8	FG205	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614064	UC dengue_Acute_FG207	DF	Mild	Acute	5	FG207	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614065	UC dengue_[0-1]_FG207	DF	Mild		8	FG207	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614066	UC dengue_[0-1]_FG209	DF	Mild		0	FG209	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614067	DSS_followup_FG215	DSS	Severe	Convalescent	follow up	FG215	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614068	UC dengue_Acute_FG221	DF	Mild	Acute	5	FG221	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614069	UC dengue_Acute_FG123	DF	Mild	Acute	5	FG123	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614070	UC dengue_[0-1]_FG123	DF	Mild		8	FG123	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614071	UC dengue_Acute_FG128	DF	Mild	Acute	3	FG128	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614072	UC dengue_Acute_FG131	DF	Mild	Acute	3	FG131	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614073	UC dengue_Dis_FG131	DF	Mild		7	FG131	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614074	DSS_dis_FG135	DSS	Severe		8	FG135	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614075	UC dengue_Dis_FG138	DF	Mild		6	FG138	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614076	UC dengue_followup_FG138	DF	Mild	Convalescent	follow up	FG138	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614077	UC dengue_Acute_FG139	DF	Mild	Acute	5	FG139	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614078	UC dengue_[0-1]_FG139	DF	Mild		8	FG139	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614079	UC dengue_[0-1]_FG141	DF	Mild		8	FG141	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614080	DSS_acute_FG143	DSS	Severe	Acute	2	FG143	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614081	DSS_dis_FG143	DSS	Severe		8	FG143	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614082	DSS_acute_FG147	DSS	Severe	Acute	3	FG147	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614083	DSS_dis_FG147	DSS	Severe		7	FG147	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614084	UC dengue_Acute_FG149	DF	Mild	Acute	2	FG149	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614085	UC dengue_Dis_FG119	DF	Mild		7	FG119	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614086	UC dengue_Acute_FG134	DF	Mild	Acute	3	FG134	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614087	DSS_followup_FG143	DSS	Severe	Convalescent	follow up	FG143	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614088	UC dengue_Acute_FG144	DF	Mild	Acute	5	FG144	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614089	UC dengue_[0-1]_FG144	DF	Mild		8	FG144	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614090	DSS_followup_FG147	DSS	Severe	Convalescent	follow up	FG147	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614091	UC dengue_Acute_FG153	DF	Mild	Acute	4	FG153	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614092	UC dengue_Acute_FG154	DF	Mild	Acute	3	FG154	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614093	UC dengue_Dis_FG154	DF	Mild		9	FG154	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614094	UC dengue_Dis_FG155	DF	Mild		8	FG155	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614095	UC dengue_Dis_FG156	DF	Mild		8	FG156	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614096	UC dengue_followup_FG156	DF	Mild	Convalescent	follow up	FG156	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614097	UC dengue_Acute_FG157	DF	Mild	Acute	5	FG157	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614098	UC dengue_[0-1]_FG158	DF	Mild		10	FG158	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614099	UC dengue_Acute_FG160	DF	Mild	Acute	3	FG160	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614100	UC dengue_Dis_FG160	DF	Mild		7	FG160	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614101	UC dengue_Acute_FG162	DF	Mild	Acute	5	FG162	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614102	UC dengue_[0-1]_FG162	DF	Mild		7	FG162	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614103	DSS_acute_FG165	DSS	Severe	Acute	3	FG165	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614104	DSS_[0-1]_FG165	DSS	Severe		7	FG165	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614105	DSS_followup_FG165	DSS	Severe	Convalescent	follow up	FG165	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614106	UC dengue_[0-1]_FG128	DF	Mild		7	FG128	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614107	UC dengue_Acute_FG136	DF	Mild	Acute	3	FG136	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614108	DSS_[0-1]_FG86	DSS	Severe		4	FG86	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614109	DSS_dis_FG86	DSS	Severe		11	FG86	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614110	DSS_acute_FG102	DSS	Severe	Acute	5	FG102	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614111	DSS_dis_FG102	DSS	Severe		10	FG102	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614112	DSS_followup_FG102	DSS	Severe	Convalescent	follow up	FG102	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614113	UC dengue_Acute_FG105	DF	Mild	Acute	3	FG105	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614114	UC dengue_Acute_FG191	DF	Mild	Acute	4	FG191	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614115	UC dengue_[0-1]_FG191	DF	Mild		7	FG191	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614116	UC dengue_Dis_FG149	DF	Mild		7	FG149	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614117	UC dengue_Acute_FG163	DF	Mild	Acute	2	FG163	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614118	UC dengue_Acute_FG171	DF	Mild	Acute	5	FG171	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614119	UC dengue_Dis_FG171	DF	Mild		10	FG171	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614120	UC dengue_Acute_FG177	DF	Mild	Acute	3	FG177	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614121	UC dengue_[0-1]_FG177	DF	Mild		7	FG177	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614122	UC dengue_Acute_FG182	DF	Mild	Acute	3	FG182	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614123	UC dengue_[0-1]_FG182	DF	Mild		6	FG182	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614124	DSS_[0-1]_FG114	DSS	Severe		7	FG114	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614125	DSS_dis_FG351	DSS	Severe		12	FG351	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614126	DSS_followup_FG351	DSS	Severe	Convalescent	follow up	FG351	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614127	UC dengue_Acute_FG364	DF	Mild	Acute	5	FG364	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614128	UC dengue_[0-1]_FG364	DF	Mild		7	FG364	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614129	UC dengue_Acute_FG365	DF	Mild	Acute	3	FG365	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614130	UC dengue_Dis_FG365	DF	Mild		8	FG365	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614131	DSS_acute_FG366	DSS	Severe	Acute	4	FG366	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614132	DSS_dis_FG366	DSS	Severe		10	FG366	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614133	DSS_[0-1]_FG2	DSS	Severe		4	FG2	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614134	UC dengue_followup_FG8	DF	Mild	Convalescent	follow up	FG8	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614135	UC dengue_followup_FG11	DF	Mild	Convalescent	follow up	FG11	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614136	UC dengue_followup_FG14	DF	Mild	Convalescent	follow up	FG14	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614137	UC dengue_followup_FG17	DF	Mild	Convalescent	follow up	FG17	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614138	DSS_acute_FG18	DSS	Severe	Acute	2	FG18	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614139	UC dengue_followup_FG19	DF	Mild	Convalescent	follow up	FG19	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614140	DSS_acute_FG174	DSS	Severe	Acute	3	FG174	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614141	DSS_dis_FG174	DSS	Severe		8	FG174	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614142	UC dengue_Acute_FG176	DF	Mild	Acute	3	FG176	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614143	UC dengue_Dis_FG176	DF	Mild		9	FG176	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614144	DSS_dis_FG179	DSS	Severe		9	FG179	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614145	DSS_followup_FG179	DSS	Severe	Convalescent	follow up	FG179	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614146	DSS_dis_FG190	DSS	Severe		8	FG190	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614147	DSS_followup_FG190	DSS	Severe	Convalescent	follow up	FG190	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614148	DSS_acute_FG212	DSS	Severe	Acute	4	FG212	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614149	DSS_[0-1]_FG212	DSS	Severe		6	FG212	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614150	DSS_dis_FG212	DSS	Severe		10	FG212	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614151	DSS_acute_FG215	DSS	Severe	Acute	3	FG215	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614152	DSS_[0-1]_FG215	DSS	Severe		5	FG215	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614153	DSS_dis_FG215	DSS	Severe		8	FG215	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614154	UC dengue_Dis_FG231	DF	Mild		8	FG231	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614155	UC dengue_Acute_FG232	DF	Mild	Acute	3	FG232	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614156	UC dengue_Dis_FG232	DF	Mild		8	FG232	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614157	UC dengue_Acute_FG233	DF	Mild	Acute	3	FG233	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614158	UC dengue_Dis_FG233	DF	Mild		8	FG233	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614159	UC dengue_Acute_FG237	DF	Mild	Acute	3	FG237	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614160	UC dengue_Dis_FG237	DF	Mild		9	FG237	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614161	UC dengue_[0-1]_FG239	DF	Mild		8	FG239	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614162	UC dengue_Acute_FG244	DF	Mild	Acute	5	FG244	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614163	UC dengue_[0-1]_FG244	DF	Mild		8	FG244	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614164	UC dengue_Acute_FG247	DF	Mild	Acute	3	FG247	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614165	UC dengue_Dis_FG247	DF	Mild		9	FG247	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614166	UC dengue_Acute_FG253	DF	Mild	Acute	4	FG253	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614167	UC dengue_[0-1]_FG253	DF	Mild		7	FG253	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614168	UC dengue_Acute_FG256	DF	Mild	Acute	2	FG256	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614169	UC dengue_Dis_FG256	DF	Mild		6	FG256	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614170	UC dengue_Acute_FG257	DF	Mild	Acute	3	FG257	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614171	UC dengue_[0-1]_FG257	DF	Mild		6	FG257	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614172	DSS_followup_FG338	DSS	Severe	Convalescent	follow up	FG338	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614173	DSS_acute_FG351	DSS	Severe	Acute	3	FG351	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614174	DSS_dis_FG389	DSS	Severe		8	FG389	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614175	DSS_followup_FG389	DSS	Severe	Convalescent	follow up	FG389	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614176	UC dengue_Acute_FG398	DF	Mild	Acute	5	FG398	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614177	UC dengue_Dis_FG398	DF	Mild		9	FG398	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614178	UC dengue_Acute_FG400	DF	Mild	Acute	5	FG400	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614179	UC dengue_[0-1]_FG400	DF	Mild		8	FG400	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614180	UC dengue_Acute_FG401	DF	Mild	Acute	3	FG401	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614181	UC dengue_Dis_FG401	DF	Mild		7	FG401	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614182	DSS_acute_FG01	DSS	Severe	Acute	2	FG01	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614183	DSS_acute_FG173	DSS	Severe	Acute	3	FG173	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614184	UC dengue_[0-1]_FG163	DF	Mild		6	FG163	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614185	UC dengue_Acute_FG444	DF	Mild	Acute	3	FG444	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614186	UC dengue_Acute_FG209	DF	Mild	Acute	Unknown	FG209	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614187	UC dengue_Dis_FG444	DF	Mild		0	FG444	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614188	UC dengue_Acute_FG118	DF	Mild	Acute	3	FG118	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614189	DSS_acute_FG135	DSS	Severe	Acute	3	FG135	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614190	UC dengue_Dis_FG136	DF	Mild		8	FG136	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614191	UC dengue_[0-1]_FG134	DF	Mild		7	FG134	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614192	DSS_acute_FG167	DSS	Severe	Acute	3	FG167	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614193	DSS_acute_FG405	DSS	Severe	Acute	4	FG405	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614194	DSS_[0-1]_FG405	DSS	Severe		8	FG405	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614195	UC dengue_Acute_FG413	DF	Mild	Acute	3	FG413	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614196	UC dengue_Dis_FG413	DF	Mild		6	FG413	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614197	UC dengue_Dis_FG416	DF	Mild		8	FG416	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614198	UC dengue_Acute_FG383	DF	Mild	Acute	3	FG383	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614199	UC dengue_[0-1]_FG383	DF	Mild		7	FG383	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614200	UC dengue_Acute_FG384	DF	Mild	Acute	4	FG384	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614201	UC dengue_Dis_FG384	DF	Mild		9	FG384	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614202	UC dengue_Acute_FG388	DF	Mild	Acute	3	FG388	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614203	UC dengue_[0-1]_FG388	DF	Mild		7	FG388	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614204	DSS_acute_FG389	DSS	Severe	Acute	3	FG389	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614205	DSS_followup_FG433	DSS	Severe	Convalescent	follow up	FG433	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614206	UC dengue_Acute_FG434	DF	Mild	Acute	4	FG434	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614207	UC dengue_Dis_FG434	DF	Mild		1	FG434	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614208	UC dengue_Acute_FG437	DF	Mild	Acute	3	FG437	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614209	UC dengue_[0-1]_FG437	DF	Mild		6	FG437	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614210	DSS_acute_FG439	DSS	Severe	Acute	4	FG439	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614211	DSS_followup_FG439	DSS	Severe	Convalescent	follow up	FG439	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614212	UC dengue_Acute_FG111	DF	Mild	Acute	4	FG111	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614213	UC dengue_Dis_FG110	DF	Mild		7	FG110	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614214	UC dengue_Acute_FG418	DF	Mild	Acute	3	FG418	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614215	UC dengue_[0-1]_FG418	DF	Mild		5	FG418	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614216	UC dengue_Acute_FG419	DF	Mild	Acute	5	FG419	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614217	UC dengue_[0-1]_FG419	DF	Mild		8	FG419	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614218	UC dengue_Acute_FG420	DF	Mild	Acute	5	FG420	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614219	UC dengue_[0-1]_FG420	DF	Mild		8	FG420	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614220	UC dengue_followup_FG422	DF	Mild	Convalescent	follow up	FG422	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614221	UC dengue_Acute_FG425	DF	Mild	Acute	3	FG425	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614222	UC dengue_[0-1]_FG425	DF	Mild		7	FG425	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614223	DSS_acute_FG429	DSS	Severe	Acute	3	FG429	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614224	DSS_followup_FG429	DSS	Severe	Convalescent	follow up	FG429	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614225	UC dengue_Acute_FG432	DF	Mild	Acute	3	FG432	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614226	UC dengue_Dis_FG432	DF	Mild		7	FG432	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614227	DSS_acute_FG433	DSS	Severe	Acute	3	FG433	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE25001	GSE25001	GSM614228	DSS_dis_FG433	DSS	Severe		8	FG433	whole blood	GPL6104	no	yes	primary meta cohort	GSE25001_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253028	Dengue Fever Patient 3	DF	Mild			3	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253029	Dengue Fever Patient 4	DF	Mild			4	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253030	Dengue Fever Patient 6	DF	Mild			6	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253031	Dengue Fever Patient 7	DF	Mild			7	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253032	Dengue Hemorrhagic Fever Patient 32	DHF	Severe			32	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253033	Dengue Fever Patient 33	DF	Mild			33	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253034	Dengue Hemorrhagic Fever Patient 34	DHF	Severe			34	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253035	Dengue Fever Patient 35	DF	Mild			35	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253036	Dengue Fever Patient 36	DF	Mild			36	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253037	Dengue Hemorrhagic Fever Patient 81	DHF	Severe			574328	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253038	Dengue Fever Patient 37	DF	Mild			37	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253039	Dengue Hemorrhagic Fever Patient 38	DHF	Severe			38	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253040	Dengue Hemorrhagic Fever Patient 39	DHF	Severe			39	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253041	Dengue Hemorrhagic Fever Patient 40	DHF	Severe			40	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253042	Dengue Fever Patient 41	DF	Mild			41	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253043	Dengue Fever Patient 42	DF	Mild			42	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253044	Dengue Fever Patient 43	DF	Mild			43	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253045	Dengue Fever Patient 44	DF	Mild			44	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253046	Dengue Hemorrhagic Fever Patient 45	DHF	Severe			45	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253047	Dengue Fever Patient 47	DF	Mild			47	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253048	Dengue Hemorrhagic Fever Patient 48	DHF	Severe			48	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253049	Dengue Hemorrhagic Fever Patient 49	DHF	Severe			49	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253050	Dengue Fever Patient 54	DF	Mild			54	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253051	Dengue Fever Patient 55	DF	Mild			55	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253052	Dengue Hemorrhagic Fever Patient 60	DHF	Severe			60	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253053	Dengue Fever Patient 66	DF	Mild			66	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253054	Dengue Fever Patient 68	DF	Mild			68	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253055	Dengue Fever Patient 80	DF	Mild			80	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253056	Convalescent Patient 3	Convalescent	NA	Convalescent		3	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253057	Convalescent Patient 4	Convalescent	NA	Convalescent		4	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253058	Convalescent Patient 6	Convalescent	NA	Convalescent		6	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253059	Convalescent Patient 33	Convalescent	NA	Convalescent		33	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253060	Convalescent Patient 34	Convalescent	NA	Convalescent		34	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253061	Convalescent Patient 35	Convalescent	NA	Convalescent		35	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253062	Convalescent Patient 36	Convalescent	NA	Convalescent		36	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253063	Convalescent Patient 37	Convalescent	NA	Convalescent		37	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253064	Convalescent Patient 38	Convalescent	NA	Convalescent		38	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253065	Convalescent Patient 39	Convalescent	NA	Convalescent		39	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253066	Convalescent Patient 41	Convalescent	NA	Convalescent		41	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253067	Convalescent Patient 44	Convalescent	NA	Convalescent		44	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253068	Convalescent Patient 45	Convalescent	NA	Convalescent		45	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253069	Convalescent Patient 47	Convalescent	NA	Convalescent		47	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253070	Convalescent Patient 48	Convalescent	NA	Convalescent		48	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253071	Convalescent Patient 49	Convalescent	NA	Convalescent		49	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253072	Convalescent Patient 54	Convalescent	NA	Convalescent		54	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253073	Convalescent Patient 55	Convalescent	NA	Convalescent		55	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253074	Convalescent Patient 80	Convalescent	NA	Convalescent		80	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253075	Healthy control c3	Healthy	Control			c3	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253076	Healthy control c5	Healthy	Control			c5	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253077	Healthy control c4	Healthy	Control			c4	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253078	Healthy control c6	Healthy	Control			c6	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253079	Healthy control c1	Healthy	Control			c1	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253080	Healthy control c8	Healthy	Control			c8	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253081	Healthy control c7	Healthy	Control			c7	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253082	Healthy control c9	Healthy	Control			c9	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE51808	GSE51808	GSM1253083	Healthy control c2	Healthy	Control			c2	whole blood	GPL13158	no	yes	primary meta cohort	GSE51808_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937330	63.3 DF1 D6	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937331	68.2 DHF D5	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937332	47.2 DF1 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937333	39.2 DF2 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937334	173.2 DF1 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937335	44.9 DSS D7	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937336	178.9 DHF D25	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937337	136.1 DHF D5	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937338	99.2 DSS D4	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937339	99.1 DSS D3	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937340	932.4 Healthy	Healthy	Control				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937341	191.2 DHF D5	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937342	18.1 DF2 D2	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937343	3014.4 Healthy	Healthy	Control				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937344	128.3 DHF D4	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937345	31.1 DHF D3	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937346	49.2 DF1 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937347	120.2 DSS D5	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937348	86.3 DHF D6	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937349	21.2 DHF D5	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937350	37.2 DF2 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937351	132.2 DSS D4	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937352	54.2 DSS D4	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937353	52.2 DF1 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937354	46.3 DF2 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937355	85.2 DF2 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937356	29.1 DHF D4	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937357	55.1 DF1 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937358	46.2 DF2 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937359	31.9 DHF D8	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937360	121.3 DSS D5	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937361	31.2 DHF D4	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937362	67.2 DF2 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937363	70.2 DSS D5	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937364	63.2 DF1 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937365	68.3 DHF D7	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937366	50.2 DF2 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937367	185.9 DHF D6	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937368	63.9 DF1 D10	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937369	1922.4 Healthy	Healthy	Control				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937370	42.9 DF1 D29	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937371	174.9 DHF D9	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937372	50.9 DF2 D6	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937373	46.9 DF2 D6	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937374	86.2 DHF D4	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937375	558.4 Healthy	Healthy	Control				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937376	189.1 DHF D3	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937377	47.4 DF1 D6	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937378	132.1 DSS D3	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937379	178.1 DHF D3	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937380	72.2 DF2 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937381	18.9 DF2 D7	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937382	39.3 DF2 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937383	44.2 DSS D5	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937384	41.3 DF1 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937385	42.3 DF1 D6	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937386	121.1 DSS D3	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937387	18.3 DF2 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937388	191.9 DHF D12	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937389	1640.4 Healthy	Healthy	Control				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937390	173.1 DF1 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937391	4469.4 Healthy	Healthy	Control				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937392	37.1 DF2 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937393	42.4 DF1 D7	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937394	128.2 DHF D3	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937395	39.9 DF2 D6	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937396	44.1 DSS D4	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937397	191.1 DHF D4	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937398	185.1 DHF D4	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937399	121.2 DSS D4	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937400	125.1 DSS D2	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937401	72.1 DF2 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937402	42.2 DF1 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937403	128.9 DHF D8	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937404	205.1 DF1 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937405	25.9 DF2 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937406	29.9 DHF D7	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937407	39.1 DF2 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937408	42.1 DF1 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937409	68.1 DHF D4	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937410	67.9 DF2 D9	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937411	189.2 DHF D4	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937412	31.3 DHF D5	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937413	55.3 DF1 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937414	2873.4 Healthy	Healthy	Control				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937415	134.2 DHF D5	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937416	121.4 DSS D6	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937417	189.9 DHF D12	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937418	52.9 DF1 D6	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937419	54.4 DSS D6	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937420	37.3 DF2 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937421	85.9 DF2 D7	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937422	134.9 DHF D6	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937423	54.1 DSS D3	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937424	174.2 DHF D5	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937425	85.3 DF2 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937426	21.3 DHF D6	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937427	84.1 DF2 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937428	44.3 DSS D6	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937429	37.9 DF2 D6	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937430	174.1 DHF D4	DHF	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937431	41.4 DF1 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937432	46.1 DF2 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937433	47.9 DF1 D7	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937434	18.2 DF2 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937435	26.1 DF2 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937436	72.9 DF2 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937437	47.1 DF1 D3	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937438	63.1 DF1 D4	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937439	70.9 DSS D8	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937440	379.4 Healthy	Healthy	Control				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937441	18.4 DF2 D5	DF	Mild				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE38246	GSE38246	GSM937442	70.1 DSS D4	DSS	Severe				PBMC	GPL15615	no	no	excluded: platform has no GEO gene-symbol annotation	GSE38246_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620826	Convalescent_1	Convalescent	NA	Convalescent			whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620827	Convalescent_2	Convalescent	NA	Convalescent			whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620828	Convalescent_3	Convalescent	NA	Convalescent			whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620829	Convalescent_4	Convalescent	NA	Convalescent			whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620830	Convalescent_5	Convalescent	NA	Convalescent			whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620831	Convalescent_6	Convalescent	NA	Convalescent			whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620832	Normal_1	Healthy	Control				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620833	Normal_2	Healthy	Control				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620834	Normal_3	Healthy	Control				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620835	Normal_4	Healthy	Control				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620836	DF_114	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620837	DF_116	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620838	DF_117	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620839	DF_120	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620840	DF_125	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620841	DF_126	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620842	DF_127	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620843	DF_128	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620844	DF_56	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620845	DF_57	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620846	DF_60	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620847	DF_17	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620848	DF_252	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620849	DF_257	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620850	DF_261	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620851	DF_263	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620852	DF_47	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620853	DF_49	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620854	DF_52	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620855	DF_54	DF	Mild				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620856	DHF_124	DHF	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620857	DHF_15	DHF	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620858	DHF_18	DHF	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620859	DHF_5	DHF	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620860	DHF_53	DHF	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620861	DHF_55	DHF	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620862	DSS_20	DSS	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620863	DSS_22	DSS	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620864	DSS_23	DSS	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620865	DSS_7	DSS	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620866	DSS_134	DSS	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620867	DSS_14	DSS	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620868	DSS_48	DSS	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+RNA	GSE25226	GSE25226	GSM620869	DSS_51	DSS	Severe				whole blood	GPL5621	no	no	excluded: platform has no GEO gene-symbol annotation	GSE25226_series_matrix.txt.gz
+PROT	PXD052720	PXD052720	XA05851DA_dz_1	XA05851DA_dz_1	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_2	XA05851DA_dz_2	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_3	XA05851DA_dz_3	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_4	XA05851DA_dz_4	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_5	XA05851DA_dz_5	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_6	XA05851DA_dz_6	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_7	XA05851DA_dz_7	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_8	XA05851DA_dz_8	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_9	XA05851DA_dz_9	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_10	XA05851DA_dz_10	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_dz_11	XA05851DA_dz_11	Normal	Control				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_1	XA05851DA_sy_1	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_2	XA05851DA_sy_2	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_3	XA05851DA_sy_3	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_4	XA05851DA_sy_4	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_5	XA05851DA_sy_5	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_6	XA05851DA_sy_6	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_7	XA05851DA_sy_7	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_8	XA05851DA_sy_8	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_9	XA05851DA_sy_9	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_10	XA05851DA_sy_10	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_11	XA05851DA_sy_11	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_12	XA05851DA_sy_12	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_13	XA05851DA_sy_13	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_14	XA05851DA_sy_14	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_15	XA05851DA_sy_15	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_16	XA05851DA_sy_16	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_17	XA05851DA_sy_17	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_18	XA05851DA_sy_18	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv
+PROT	PXD052720	PXD052720	XA05851DA_sy_19	XA05851DA_sy_19	Dengue	Case				blood serum	Orbitrap Exploris 480 (DIA)	no	yes	primary proteome cohort (case vs control)	PXD052720.sdrf.tsv

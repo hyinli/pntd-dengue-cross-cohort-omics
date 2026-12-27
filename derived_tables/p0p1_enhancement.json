@@ -1,0 +1,252 @@
+{
+ "exploratory_status": "Exploratory post hoc, hypothesis-generating; not confirmatory",
+ "p0_gse51808": {
+  "metadata_limit": "No day-of-fever or age fields in GSE51808; stratification by day/age not possible",
+  "direction_consistent_3cohorts": 1,
+  "direction_consistent_43777_25001": 11,
+  "n_neutro": 11,
+  "baseline_auc": {
+   "GSE43777_GPL570": 0.7207977207977208,
+   "GSE25001": 0.77265625,
+   "GSE51808": 0.39444444444444443
+  },
+  "score_mean_sd": {
+   "GSE43777_GPL570": {
+    "severe_mean": 0.5794573369090428,
+    "severe_sd": 1.0973564413720422,
+    "mild_mean": -0.27899797703028,
+    "mild_sd": 0.5620523674899361
+   },
+   "GSE25001": {
+    "severe_mean": 0.5568420486194747,
+    "severe_sd": 0.8167425273139876,
+    "mild_mean": -0.22273681944779003,
+    "mild_sd": 0.6619956758882375
+   },
+   "GSE51808": {
+    "severe_mean": -0.19714432908868906,
+    "severe_sd": 0.6398240751078884,
+    "mild_mean": 0.10952462727149373,
+    "mild_sd": 0.9349373540351307
+   }
+  },
+  "composition": [
+   {
+    "comparison": "DHF_vs_DF_primary",
+    "n_num": 10,
+    "n_den": 18,
+    "mean_num_z": -0.19714432908868906,
+    "mean_den_z": 0.10952462727149373,
+    "auc": 0.39444444444444443,
+    "se": 0.11120003703645036,
+    "ci_low": 0.17649237185300173,
+    "ci_high": 0.6123965170358872
+   },
+   {
+    "comparison": "DHF_DF_vs_Healthy",
+    "n_num": 28,
+    "n_den": 9,
+    "mean_num_z": -1.3059989597711106e-16,
+    "mean_den_z": -0.27328244892095044,
+    "auc": 0.6190476190476191,
+    "se": 0.09537654667909677,
+    "ci_low": 0.4321095875565894,
+    "ci_high": 0.8059856505386487
+   },
+   {
+    "comparison": "DF_vs_Healthy",
+    "n_num": 18,
+    "n_den": 9,
+    "mean_num_z": 0.10952462727149373,
+    "mean_den_z": -0.27328244892095044,
+    "auc": 0.6481481481481481,
+    "se": 0.10788714139312203,
+    "ci_low": 0.43668935101762896,
+    "ci_high": 0.8596069452786673
+   },
+   {
+    "comparison": "DHF_vs_Healthy",
+    "n_num": 10,
+    "n_den": 9,
+    "mean_num_z": -0.19714432908868906,
+    "mean_den_z": -0.27328244892095044,
+    "auc": 0.5666666666666667,
+    "se": 0.14120294474598705,
+    "ci_low": 0.28990889496453204,
+    "ci_high": 0.8434244383688012
+   },
+   {
+    "comparison": "DHF_vs_DF_Healthy",
+    "n_num": 10,
+    "n_den": 27,
+    "mean_num_z": -0.19714432908868906,
+    "mean_den_z": -0.018077731459321015,
+    "auc": 0.45185185185185184,
+    "se": 0.10972705560336866,
+    "ci_low": 0.23678682286924926,
+    "ci_high": 0.6669168808344544
+   },
+   {
+    "comparison": "DHF_vs_Convalescent",
+    "n_num": 10,
+    "n_den": 19,
+    "mean_num_z": -0.19714432908868906,
+    "mean_den_z": -0.1727257571868374,
+    "auc": 0.5105263157894736,
+    "se": 0.12553364084209345,
+    "ci_low": 0.26448037973897043,
+    "ci_high": 0.7565722518399768
+   },
+   {
+    "comparison": "DF_vs_Convalescent",
+    "n_num": 18,
+    "n_den": 19,
+    "mean_num_z": 0.10952462727149373,
+    "mean_den_z": -0.1727257571868374,
+    "auc": 0.5994152046783626,
+    "se": 0.09742660600487388,
+    "ci_low": 0.4084590569088098,
+    "ci_high": 0.7903713524479155
+   }
+  ],
+  "gene_auc": [
+   {
+    "gene": "CEACAM8",
+    "auc_DHF_vs_DF": 0.48888888888888893,
+    "ci_low": 0.2624648827643091,
+    "ci_high": 0.7153128950134687,
+    "mean_DHF": 7.414768035714286,
+    "mean_DF": 7.567260198412699,
+    "cohen_d": -0.07889144197864026
+   },
+   {
+    "gene": "MMP8",
+    "auc_DHF_vs_DF": 0.5166666666666667,
+    "ci_low": 0.29201220234739655,
+    "ci_high": 0.7413211309859369,
+    "mean_DHF": 6.495983642857143,
+    "mean_DF": 6.551829990079365,
+    "cohen_d": -0.030266370795697266
+   },
+   {
+    "gene": "LTF",
+    "auc_DHF_vs_DF": 0.5222222222222223,
+    "ci_low": 0.29581190681967473,
+    "ci_high": 0.7486325376247698,
+    "mean_DHF": 9.47202394642857,
+    "mean_DF": 9.387299910714285,
+    "cohen_d": 0.044688746439253496
+   },
+   {
+    "gene": "DEFA4",
+    "auc_DHF_vs_DF": 0.5055555555555555,
+    "ci_low": 0.27886816418951343,
+    "ci_high": 0.7322429469215976,
+    "mean_DHF": 6.324042125,
+    "mean_DF": 6.561720982142856,
+    "cohen_d": -0.1403217646933319
+   },
+   {
+    "gene": "CAMP",
+    "auc_DHF_vs_DF": 0.4722222222222222,
+    "ci_low": 0.24347253988149498,
+    "ci_high": 0.7009719045629494,
+    "mean_DHF": 8.208940964285715,
+    "mean_DF": 8.386510198412699,
+    "cohen_d": -0.163018415380984
+   },
+   {
+    "gene": "MPO",
+    "auc_DHF_vs_DF": 0.30000000000000004,
+    "ci_low": 0.07072581307991935,
+    "ci_high": 0.5292741869200808,
+    "mean_DHF": 5.489508991071427,
+    "mean_DF": 6.533471369047619,
+    "cohen_d": -0.7306943099693195
+   },
+   {
+    "gene": "LCN2",
+    "auc_DHF_vs_DF": 0.5,
+    "ci_low": 0.2538076540886241,
+    "ci_high": 0.746192345911376,
+    "mean_DHF": 8.620333214285715,
+    "mean_DF": 8.806592341269841,
+    "cohen_d": -0.17991592310172105
+   },
+   {
+    "gene": "S100P",
+    "auc_DHF_vs_DF": 0.35555555555555557,
+    "ci_low": 0.1460037219884319,
+    "ci_high": 0.5651073891226792,
+    "mean_DHF": 9.61511280357143,
+    "mean_DF": 10.262436765873014,
+    "cohen_d": -0.5181102767675716
+   },
+   {
+    "gene": "PGLYRP1",
+    "auc_DHF_vs_DF": 0.44999999999999996,
+    "ci_low": 0.2314372172892132,
+    "ci_high": 0.6685627827107867,
+    "mean_DHF": 5.535604607142856,
+    "mean_DF": 5.764770416666668,
+    "cohen_d": -0.2057312942274502
+   },
+   {
+    "gene": "TCN1",
+    "auc_DHF_vs_DF": 0.2888888888888889,
+    "ci_low": 0.07018786838988869,
+    "ci_high": 0.5075899093878892,
+    "mean_DHF": 7.569644910714286,
+    "mean_DF": 8.500418988095241,
+    "cohen_d": -0.7183027434249679
+   },
+   {
+    "gene": "MCEMP1",
+    "auc_DHF_vs_DF": 0.2833333333333333,
+    "ci_low": 0.08714759063354646,
+    "ci_high": 0.47951907603312016,
+    "mean_DHF": 8.397701160714286,
+    "mean_DF": 9.149979394841269,
+    "cohen_d": -0.6527947260615805
+   }
+  ]
+ },
+ "p1_metaregression": {
+  "baseline_re_sig": 84,
+  "window_re_sig": 69,
+  "day_matched_2cohort_re_sig": 72,
+  "neutro_base_I2_median": 79.68557869782987,
+  "neutro_window_I2_median": 75.50297786591835,
+  "neutro_daymatched_I2_median": 0.0,
+  "neutro_base_I2_range": [
+   5.335469453331414,
+   87.02101617304126
+  ],
+  "neutro_window_I2_range": [
+   0.0,
+   84.47675962159225
+  ],
+  "covariates": {
+   "severity_DSS_vs_DHF": {
+    "median_R2_pct": 54.80201071079256,
+    "median_I2_res_pct": 0.0,
+    "median_beta": -0.00908378274736086,
+    "n_beta_p_lt_005": 1440,
+    "median_tau2": 0.0
+   },
+   "day_known_fraction": {
+    "median_R2_pct": 48.485701668862035,
+    "median_I2_res_pct": 0.0,
+    "median_beta": 0.0008293813086685014,
+    "n_beta_p_lt_005": 947,
+    "median_tau2": 0.0
+   }
+  },
+  "loo_re_primary_sig": {
+   "GSE43777_GPL570": 2,
+   "GSE25001": 142,
+   "GSE51808": 227
+  },
+  "collinearity_caveat": "With k=3 cohorts, cohort-level covariates are collinear with cohort identity; R2 is descriptive, not causal"
+ }
+}
