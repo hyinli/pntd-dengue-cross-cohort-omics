@@ -30,7 +30,9 @@ def main():
         return "[" + ", ".join(str(num[k]) for k in re.findall(r"@([A-Za-z0-9_]+)", m.group(1))) + "]"
 
     numbered = re.sub(r"\[((?:@[A-Za-z0-9_]+(?:\s*;\s*|\s*,\s*)*)+)\]", repl, text)
-    refs = ["## References", ""] + [
+    # The "## References" heading is already present in manuscript_draft.md;
+    # emit only the numbered entries to avoid a duplicated heading (clause 27).
+    refs = [
         f"{num[k]}. {re.sub(r'\.{2,}', '.', meta[k]['vancouver']).strip()}" for k in order
     ]
     final = numbered.replace("{{REFERENCES}}", "\n".join(refs))

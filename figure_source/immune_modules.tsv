@@ -1,0 +1,8 @@
+module	median_log2FC
+Neutrophil	0.77
+Monocyte	-0.06
+T_cell	-0.14
+B_cell	0.12
+NK_cell	-0.17
+Platelet	-0.01
+Endothelial	0.05

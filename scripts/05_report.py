@@ -16,7 +16,17 @@ FIG = OUT / "figures"
 FIG.mkdir(exist_ok=True)
 plt.rcParams["font.family"] = "Times New Roman"
 plt.rcParams["font.sans-serif"] = ["Times New Roman"]
+plt.rcParams["font.size"] = 9
+plt.rcParams["xtick.labelsize"] = 8
+plt.rcParams["ytick.labelsize"] = 8
+plt.rcParams["axes.labelsize"] = 9
+plt.rcParams["legend.fontsize"] = 8
 RED, GREEN, GREY = "#C62828", "#2E7D32", "#9E9E9E"
+
+
+def save_both(fig, png):
+    fig.savefig(png, dpi=300)
+    fig.savefig(png.with_suffix(".pdf"))
 
 
 def rd(name: str) -> list[dict]:
@@ -31,7 +41,7 @@ def volcano(rows, path, title, xlabel, secreted_col=False, fc_thresh=0.5):
     sig = q < 0.05
     up, dn = sig & (fc > fc_thresh), sig & (fc < -fc_thresh)
     mid = sig & ~(up | dn)
-    fig, ax = plt.subplots(figsize=(7.2, 5.2), dpi=300)
+    fig, ax = plt.subplots(figsize=(7.0, 5.0), dpi=300)
     if secreted_col:
         ns = np.array([r["secreted"] == "yes" for r in rows])
         ax.scatter(fc[~sig & ns], y[~sig & ns], s=5, c="#CFD8DC", alpha=0.5, label="Secreted, NS")
@@ -43,9 +53,10 @@ def volcano(rows, path, title, xlabel, secreted_col=False, fc_thresh=0.5):
     ax.scatter(fc[dn], y[dn], s=10, c=GREEN, alpha=0.85, label=f"Down (n={dn.sum()})")
     ax.axvline(0, color=GREY, lw=0.7, ls="--")
     ax.axhline(-np.log10(0.05), color=GREY, lw=0.7, ls="--")
-    ax.set_xlabel(xlabel); ax.set_ylabel("-log10(FDR q)"); ax.set_title(title, fontsize=11)
-    ax.legend(fontsize=7, loc="upper left", frameon=False)
-    fig.tight_layout(); fig.savefig(path); plt.close(fig)
+    ax.set_xlabel(xlabel); ax.set_ylabel("-log10(FDR q)"); ax.set_title(title, fontsize=10)
+    ax.legend(loc="upper left", frameon=False)
+    ax.tick_params(labelsize=8)
+    fig.tight_layout(); save_both(fig, path); plt.close(fig)
 
 
 def main():
@@ -58,21 +69,21 @@ def main():
 
     rx = -np.log10(np.maximum([float(r["rna_p"]) for r in enr], 1e-300))
     py = -np.log10(np.maximum([float(r["prot_p"]) for r in enr], 1e-300))
-    fig, ax = plt.subplots(figsize=(6.8, 5.2), dpi=300)
+    fig, ax = plt.subplots(figsize=(6.6, 5.0), dpi=300)
     ax.scatter(rx, py, s=14, c="#B0BEC5", alpha=0.7, label="KEGG pathways (n=%d)" % len(enr))
     for r in [z for z in enr if z["layer"] != "Neither"]:
         x, y = -np.log10(max(float(r["rna_p"]), 1e-300)), -np.log10(max(float(r["prot_p"]), 1e-300))
         c = RED if r["layer"] in ("Concordant", "Protein-only") else GREEN
         ax.scatter([x], [y], s=34, c=c, edgecolors="black", linewidths=0.4)
         ax.annotate(r["pathway"].replace(" signaling pathway", "").replace(" pathway", ""),
-                    (x, y), fontsize=6.5, xytext=(4, 3), textcoords="offset points")
+                    (x, y), fontsize=7, xytext=(4, 3), textcoords="offset points")
     ax.axhline(-np.log10(0.05), color=GREY, lw=0.7, ls="--")
     ax.axvline(-np.log10(0.05), color=GREY, lw=0.7, ls="--")
     ax.set_xlabel("Transcriptome -log10(p), Severe vs Mild")
     ax.set_ylabel("Secreted proteome -log10(p), Case vs Normal")
     ax.set_title("Pathway-level cross-omics signal (nominal p; none survive BH FDR)", fontsize=10)
-    ax.legend(fontsize=7, frameon=False)
-    fig.tight_layout(); fig.savefig(FIG / "fig3_pathway_cross_omics.png"); plt.close(fig)
+    ax.legend(frameon=False)
+    fig.tight_layout(); save_both(fig, FIG / "fig3_pathway_cross_omics.png"); plt.close(fig)
 
     lines = (OUT / "discordance_summary.md").read_text(encoding="utf-8")
     mods, in_tbl = [], False
@@ -90,9 +101,9 @@ def main():
                 color=[RED if m[1] > 0 else GREEN for m in mods], alpha=0.85)
         ax.axvline(0, color=GREY, lw=0.8)
         ax.set_xlabel("Median log2FC (Severe vs Mild, RNA meta)")
-        ax.set_title("Immune-cell marker modules", fontsize=11)
+        ax.set_title("Immune-cell marker modules", fontsize=10)
         ax.invert_yaxis(); fig.tight_layout()
-        fig.savefig(FIG / "fig4_immune_modules.png"); plt.close(fig)
+        save_both(fig, FIG / "fig4_immune_modules.png"); plt.close(fig)
     print("Figures:", ", ".join(p.name for p in sorted(FIG.glob("*.png"))))
 
 

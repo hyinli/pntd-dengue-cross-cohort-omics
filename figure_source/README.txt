@@ -1,0 +1,1 @@
+Self-contained figure reproduction directory. Run 'python 17_revise_figures.py' here with Python 3.12+, numpy, scipy and matplotlib to regenerate the eight 300 dpi PNG and vector PDF figures from the source TSV/JSON tables in this directory.

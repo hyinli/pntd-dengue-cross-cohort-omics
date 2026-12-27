@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 from docx import Document
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH  # noqa: F401
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
@@ -116,6 +116,7 @@ def main():
 
     lines = SRC.read_text(encoding="utf-8").splitlines()
     in_refs = in_legends = False
+    current_table = ""
     i = n_ref = n_tbl = n_fig = 0
     while i < len(lines):
         ln = lines[i].strip()
@@ -124,6 +125,7 @@ def main():
             continue
         if ln.startswith("## "):
             title = ln[3:].strip()
+            current_table = ""
             in_refs = title == "References"
             in_legends = title == "Figure legends"
             p = doc.add_paragraph()
@@ -160,10 +162,14 @@ def main():
                 ncols = max(len(r) for r in rows)
                 t = doc.add_table(rows=len(rows), cols=ncols)
                 three_line(t)
+                num_cols = ({4} if current_table.startswith("Table 1.")
+                            else {1} if current_table.startswith("Table 2.") else set())
                 for ri, row in enumerate(rows):
                     for ci in range(ncols):
                         p = t.cell(ri, ci).paragraphs[0]
                         p.paragraph_format.space_after = Pt(1)
+                        if ci in num_cols:
+                            p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
                         add_rich(p, row[ci] if ci < len(row) else "", size=9, base_bold=(ri == 0))
                 n_tbl += 1
             continue
@@ -172,7 +178,7 @@ def main():
             fp = FIGMAP.get(m.group(1))
             if fp and fp.exists():
                 p = doc.add_paragraph()
-                p.add_run().add_picture(str(fp), width=Inches(5.7))
+                p.add_run().add_picture(str(fp), width=Inches(6.9))
                 n_fig += 1
             p = doc.add_paragraph()
             add_rich(p, ln, size=10)
@@ -186,9 +192,13 @@ def main():
             i += 1
             continue
         p = doc.add_paragraph()
+        mt = re.match(r"\*\*(Table \d)\.", ln)
+        if mt:
+            current_table = mt.group(1) + "."
         if ln.startswith("**Table ") or re.match(r"\*\*S\d (Table|Checklist)", ln):
             p.paragraph_format.space_before = Pt(6)
-        add_rich(p, ln, size=11)
+        is_note = bool(re.match(r"\*\*Table \d+ notes:", ln))
+        add_rich(p, ln, size=9.5 if is_note else 11)
         i += 1
 
     doc.save(str(OUT))
